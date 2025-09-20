@@ -1,0 +1,15 @@
+Model Name,Company,Input_Cost_per_1M_Tokens,Output_Cost_per_1M_Tokens,Performance_Elo,Training_Energy_GWh
+GPT-5,OpenAI,1.25,10.0,1310.0,2.0
+Gemini 2.5 Pro,Google,3.0,10.0,1285.0,1.5
+Claude 4 Opus,Anthropic,15.0,75.0,1298.0,
+Llama 4 (Maverick),Meta,0.35,0.45,1275.0,1.2
+Grok-4,xAI,3.0,15.0,1260.0,
+DeepSeek R1,DeepSeek AI,0.55,2.19,1255.0,
+Mistral Large 2,Mistral AI,0.4,2.0,1240.0,
+Qwen2 (72B),Alibaba,0.0,0.0,1248.0,0.9
+SeaLLM,Sea AI Lab,0.0,0.0,,
+Nemotron-4 (340B),NVIDIA,0.0,0.0,1230.0,
+Reka Core,Reka AI,2.5,10.0,1225.0,
+Command R+,Cohere,2.5,10.0,1235.0,
+DBRX,Databricks,0.0,0.0,1220.0,0.6
+Claude 4 Sonnet,Anthropic,3.0,15.0,1250.0,
